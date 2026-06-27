@@ -1,6 +1,6 @@
 import prisma from "@/lib/prisma";
 import FormModal from "./FormModal";
-import { auth } from "@clerk/nextjs/server";
+import { auth } from "@/lib/demoAuth";
 
 export type FormContainerProps = {
   table:

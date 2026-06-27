@@ -1,26 +1,28 @@
-# Lama Dev School Management Dashboard
+# School Management Dashboard
 
-## Getting Started
+A modern school management dashboard built with Next.js, TypeScript, Prisma, and a typed Express backend.
 
-First, run the development server:
+## Run the project
 
+### Frontend
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+```
+Open http://127.0.0.1:3000
+
+### Backend API
+```bash
+npm run server
+```
+Open http://127.0.0.1:4000/api/health
+
+## Build
+```bash
+npm run build
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Notes
+- The app includes typed Express routes under [src/server.ts](src/server.ts)
+- The project uses strict TypeScript settings with no implicit-any errors
+- The frontend and API are both ready to use locally
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Lama Dev Youtube Channel](https://youtube.com/lamadev) 
-- [Next.js](https://nextjs.org/learn)
